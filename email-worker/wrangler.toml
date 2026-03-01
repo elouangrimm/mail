@@ -1,0 +1,11 @@
+name = "mail-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "EMAILS"
+id = "e6127847a0c34ea78e92b636d69d36ba"
+
+[[routes]]
+pattern = "mail-api.e5g.dev/*"
+zone_name = "e5g.dev"

@@ -1,0 +1,3 @@
+email-worker/node_modules
+email-worker/.wrangler
+email-worker/package-lock.json
